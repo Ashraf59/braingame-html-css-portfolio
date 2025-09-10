@@ -1,0 +1,449 @@
+@import "utilities.css";
+
+:root{
+    --primary: #3DCFD3;
+    --dark: #161616;
+    --white: #FFFFFF;
+    --light: #898989;
+    --gray: #F2F2F2;
+    --secondary:#070606;
+}
+
+body{
+     font-family: "Poppins", sans-serif;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    background-color: var(--dark);
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 73% 80%, 0 100%);
+}
+
+.hero .right{
+    margin-top: -8rem;
+}
+
+header nav .right a{
+    color: var(--white);
+    text-decoration: none;
+    font-size: 1.2rem;
+    margin-right: 2rem;
+    transition: all .3s ease;
+}
+
+header nav .right a:hover{
+    color: var(--primary);
+}
+
+header nav .left img{
+    margin-right: 3rem;
+}
+
+.hero{
+    padding: 10rem 0;
+}
+.hero .right{
+    color: var(--white);
+}
+
+.hero .right h6{
+    font-size: 2rem;
+    color: var(--primary);
+    margin-bottom: 1.6rem;
+}
+.hero .right h1{
+    font-size: 4rem;
+    color: var(--white);
+    margin-bottom: 1.6rem;
+    line-height: 1.2;
+}
+
+.hero .right h1 span{
+    color: var(--primary);
+}
+
+.hero .right p{
+    font-size: 1.1rem;
+    line-height: 1.9;
+     margin-bottom: 1.6rem;
+}
+
+.hero .left img{
+    width: 400px;
+}
+
+.social-icon a img{
+    background-color: var(--dark);
+}
+
+section{
+    padding: 6rem 0;
+}
+
+section.about .right h2{
+    font-size: 1.8rem;
+    margin-bottom: 1.3rem;
+}
+
+section.about .right h2 span{
+    color: var(--primary);
+}
+
+section.about .right h5{
+    font-size: 1.4rem;
+    margin-bottom: 1.3rem;
+    
+}
+
+section.about .right p{
+    font-size: 1.1rem;
+    line-height: 1.7;
+    margin-bottom: 1.7rem;
+}
+section.about .right .social-icon a{
+    margin-right: .8rem;
+}
+
+section.about .right .social-icon a i{
+    font-size: 1.7rem;
+    background-color: var(--dark);
+    color: var(--white);
+    padding: .7rem;
+    border-radius: 50%;
+    transition: all .3s ease;
+}
+
+section.about .right .social-icon a i:hover{
+    background-color: var(--primary);
+    transform: translateY(-5px);
+   
+}
+
+section.about .left img{
+    height: 480px;
+    border-radius: 12px;
+}
+
+section.service{
+    background-color: var(--gray);
+}
+
+section.service .container{
+    text-align: center;
+}
+
+section.service .container .service-title {
+    font-size: 2.2rem;
+}
+
+section.service .container .service-title span{
+    color: var(--primary);
+}
+section.service .card-wrapper{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-column-gap: 2rem;
+    grid-row-gap: 5rem;
+    margin-top: 5rem;
+    
+
+}
+
+section.service .card-wrapper .card{
+    background-color: var(--white);
+    padding: 4rem 2rem;
+    position: relative;
+    border-radius: 12px;
+    transition: all .3s ease;
+}
+
+section.service .card-wrapper .card:hover{
+    background-color: var(--dark);
+    cursor: pointer;
+    
+}
+
+section.service .card-wrapper .card i{
+    font-size: 3.2rem;
+    background-color: var(--primary);
+    padding: .8rem;
+    border-radius: 5px;
+    position: absolute;
+    top: -40px;
+    transform: translateX(-50%);
+}
+
+section.service .card-wrapper .card h3{
+    font-size: 2rem;
+}
+section.service .card-wrapper .card:hover h3{
+    color: var(--white);
+}
+
+section.service .card-wrapper .card p{
+    color: var(--light);
+    font-size: 1.1rem;
+    line-height: 1.7;
+}
+section.service .card-wrapper .card:hover p{
+    color: var(--white);
+}
+
+section.freelancer{
+    color: var(--white);
+    text-align: center;
+    min-height: 400px;
+    background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url("../images/camera.png");
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 75% 80%, 0 100%);
+    padding-top: 6rem;
+    padding-bottom: 10rem;
+}
+
+section.freelancer h1{
+    font-size: 50px;
+}
+section.freelancer p{
+    font-size: 20px;
+    padding-block: 30px;
+}
+
+section.work{
+    background-color: var(--gray);
+}
+
+section.work .work-title{
+    text-align: center;
+
+}
+
+section.work .work-title h1{
+    font-size: 1.8rem;
+}
+section.work .work-title p{
+    font-size: 1.2rem;
+    color: #898989;
+}
+
+section.work .work-title  span{
+    color: var(--primary);
+}
+
+section.work .work-wrapper{
+    margin-top: 45px;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-gap: 2rem;
+}
+
+section.work .work-wrapper .work-card{
+    height: 250px;
+    position: relative;
+}
+
+section.work .work-wrapper .work-card .overlay{
+    width: 100%;
+    height: 100%;
+    background-color: rgb(61, 207, 211,0.9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    transition: all .3s ease;
+}
+
+section.work .work-wrapper .work-card:hover .overlay{
+    opacity: 1;
+}
+
+section.work .work-wrapper .work-card .overlay span{
+    font-size: 1.5rem;
+}
+
+section.work .work-wrapper .work-card .overlay a{
+    text-decoration: none;
+    color: var(--white);
+    font-size: 2rem;
+}
+
+section.work .work-wrapper .work-card img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+footer.footer{
+    background-color: var(--dark);
+    color: var(--white);
+    padding-block: 5rem;
+}
+
+footer.footer .footer-wrapper{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+footer.footer .footer-wrapper .footer-card h3{
+    color: var(--primary);
+    font-size: 1.5rem;
+    padding-bottom: 10px;
+}
+
+footer.footer .footer-wrapper .footer-card ul{
+    list-style: none;
+    
+}
+footer.footer .footer-wrapper .footer-card ul li:hover{
+    color: var(--primary);
+    cursor: pointer;
+}
+footer.footer .footer-wrapper .footer-card ul li{
+    transition: all .3s ease;
+    line-height: 1.9;
+    font-size: 1.3rem;
+}
+
+section.blog{
+    background-color: var(--dark);
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 75% 85%, 0 100%);
+    padding-bottom: 15rem;
+}
+
+section.blog .blog-title{
+    text-align: center;
+    color: var(--white);
+    margin-bottom: 70px;
+}
+
+section.blog .blog-title h1{
+    font-size: 40px;
+}
+
+section.blog .blog-title h1 span{
+    color: var(--primary);
+}
+
+section.blog .blog-title p{
+    font-size: 20px;
+    color: #898989;
+}
+
+section.blog .blog-wrapper{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 30px;
+}
+
+section.blog .blog-wrapper .blog-card{
+    background-color: var(--white);
+}
+
+section.blog .blog-wrapper .blog-card .blog-content{
+    padding: 25px;
+}
+
+section.blog .blog-wrapper .blog-card .blog-content h3{
+    color: var(--dark);
+    font-size: 24px;
+     margin-bottom: 15px;
+    
+} 
+
+section.blog .blog-wrapper .blog-card .blog-content span{
+    color: gray;
+   
+    
+}
+
+section.blog .blog-wrapper .blog-card .blog-content p{
+    color: var(--light);
+    margin-block: 15px;
+    line-height: 1.7;
+}
+
+section.blog .blog-wrapper .blog-card .blog-content .read-more{
+    text-decoration: none;
+    font-size: 20px;
+    color: var(--primary);
+}
+
+section.contact .contact-title{
+    text-align: center;
+    margin-bottom: 50px
+}
+
+section.contact .contact-title h1{
+    font-size: 35px;
+}
+
+section.contact .contact-title h1 span{
+    color: var(--primary);
+}
+
+section.contact .contact-wrapper{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 40px;
+    text-align: center;
+}
+
+section.contact .contact-wrapper .contact-card i{
+    color: var(--primary);
+    font-size: 60px;
+}
+
+section.contact .contact-wrapper .contact-card h3{
+    font-size: 35px;
+}
+section.contact .contact-wrapper .contact-card p{
+    color: var(--light);
+    font-size: 25px;
+}
+
+section.contact .contact-form input{
+        height: 60px;
+        border: 1px solid var(--light);
+}
+
+section.contact .contact-form input:focus{
+    outline: 0;
+    
+}
+section.contact .contact-form textarea:focus{
+    outline: 0;
+    
+}
+
+section.contact .contact-form .input-1{
+    width: 45%;
+    margin-inline: 10px;
+}
+section.contact .contact-form .input-2{
+    width: 92%;
+}
+
+section.contact .contact-form textarea{
+        width: 92%;
+}
+
+section.contact .contact-form{
+    text-align: center;
+    margin-top: 40px;
+}
+
+section.contact .btn-div{
+    margin-top: 50px;
+    text-align: center;
+}
+
+
+
+
